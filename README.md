@@ -12,12 +12,22 @@ A collection of reusable agent skills.
 | --- | --- |
 | — | Coming soon |
 
-## Usage
+## Installation
 
-Clone this repository or copy the desired skill directory into your agent's skills folder.
+Install skills from this repository using [`npx skills`](https://github.com/vercel-labs/skills):
 
 ```bash
-git clone <repository-url>
+# Install skills interactively (or all skills)
+npx skills add <owner>/skills
+
+# List available skills
+npx skills add <owner>/skills --list
+
+# Install a specific skill
+npx skills add <owner>/skills --skill <skill-name>
+
+# Install globally
+npx skills add <owner>/skills -g
 ```
 
 ## License

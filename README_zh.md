@@ -12,12 +12,22 @@
 | --- | --- |
 | — | 即將推出 |
 
-## 使用方式
+## 安裝方式
 
-複製此儲存庫，或將所需的技能目錄複製到你的 Agent 技能資料夾中。
+透過 [`npx skills`](https://github.com/vercel-labs/skills) 直接從此儲存庫安裝技能：
 
 ```bash
-git clone <repository-url>
+# 互動式選擇或安裝所有技能
+npx skills add <owner>/skills
+
+# 列出可用技能
+npx skills add <owner>/skills --list
+
+# 安裝指定技能
+npx skills add <owner>/skills --skill <skill-name>
+
+# 全域安裝
+npx skills add <owner>/skills -g
 ```
 
 ## 授權條款
