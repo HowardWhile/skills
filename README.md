@@ -10,14 +10,24 @@ A collection of reusable agent skills.
 
 | Skill | Description |
 | --- | --- |
-| — | Coming soon |
+| [`lazy-stage`](skills/lazy-stage/SKILL.md) | Stage current git changes and generate an appropriate commit message in the user's familiar language without committing. |
 
-## Usage
+## Installation
 
-Clone this repository or copy the desired skill directory into your agent's skills folder.
+Install skills from this repository using [`npx skills`](https://github.com/vercel-labs/skills):
 
 ```bash
-git clone <repository-url>
+# Install skills interactively (or all skills)
+npx skills add HowardWhile/skills
+
+# List available skills
+npx skills add HowardWhile/skills --list
+
+# Install a specific skill
+npx skills add HowardWhile/skills --skill lazy-stage
+
+# Install globally
+npx skills add HowardWhile/skills -g
 ```
 
 ## License
