@@ -2,28 +2,29 @@
 
 English | [繁體中文](README_zh.md)
 
-A collection of reusable agent skills.
+Reusable [Agent Skills](https://github.com/vercel-labs/skills) for daily dev workflows. Install in one command—no manual copy-paste.
 
-## Available Skills
-
-<!-- Add your skills here -->
-
-| Skill | Description |
-| --- | --- |
-| [`lazy-stage`](skills/lazy-stage/SKILL.md) | Stage current git changes and generate an appropriate commit message in the user's familiar language without committing. |
-
-## Installation
-
-Install skills from this repository using [`npx skills`](https://github.com/vercel-labs/skills):
+## Quickstart
 
 ```bash
-# Install skills interactively (or all skills)
 npx skills add HowardWhile/skills
+```
 
-# List available skills
+Then invoke a skill in your agent (e.g., `/lazy-stage`).
+
+## Skills
+
+| Skill | What it does | Invoke |
+| --- | --- | --- |
+| [`lazy-stage`](skills/lazy-stage/SKILL.md) | Stages current git changes safely (skips `.env`, keys, unrelated files) and drafts a Conventional Commits message in your language. Never auto-commits. | `/lazy-stage` |
+
+## Install Options
+
+```bash
+# List all skills
 npx skills add HowardWhile/skills --list
 
-# Install a specific skill
+# Install one skill
 npx skills add HowardWhile/skills --skill lazy-stage
 
 # Install globally
@@ -32,4 +33,4 @@ npx skills add HowardWhile/skills -g
 
 ## License
 
-This project is licensed under the [MIT License](LICENSE).
+[MIT](LICENSE)
