@@ -16,7 +16,7 @@ npx skills add HowardWhile/skills
 
 | 技能 | 功能 | 呼叫方式 |
 | --- | --- | --- |
-| [`lazy-stage`](skills/lazy-stage/SKILL.md) | 安全 stage 本次變更（略過 `.env`、金鑰與無關檔案），並以對話語言草擬 Conventional Commits 訊息；絕不自動 commit。 | `/lazy-stage` |
+| [`lazy-stage`](skills/lazy-stage/SKILL.md) | Stage 並以熟悉的語言產生合適的 commit 訊息（不自動 commit）。 | `/lazy-stage` |
 
 ## 進階安裝
 

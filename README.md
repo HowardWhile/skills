@@ -16,7 +16,7 @@ Then invoke a skill in your agent (e.g., `/lazy-stage`).
 
 | Skill | What it does | Invoke |
 | --- | --- | --- |
-| [`lazy-stage`](skills/lazy-stage/SKILL.md) | Stages current git changes safely (skips `.env`, keys, unrelated files) and drafts a Conventional Commits message in your language. Never auto-commits. | `/lazy-stage` |
+| [`lazy-stage`](skills/lazy-stage/SKILL.md) | Stages changes and generates an appropriate commit message in your familiar language without committing. | `/lazy-stage` |
 
 ## Install Options
 
