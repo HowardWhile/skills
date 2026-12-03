@@ -10,7 +10,7 @@
 
 | 技能 | 說明 |
 | --- | --- |
-| — | 即將推出 |
+| [`lazy-stage`](skills/lazy-stage/SKILL.md) | 將本次變更加入 git stage，並以使用者熟悉的語言產生合適的 commit 訊息（不自動 commit）。 |
 
 ## 安裝方式
 
@@ -18,16 +18,16 @@
 
 ```bash
 # 互動式選擇或安裝所有技能
-npx skills add <owner>/skills
+npx skills add HowardWhile/skills
 
 # 列出可用技能
-npx skills add <owner>/skills --list
+npx skills add HowardWhile/skills --list
 
 # 安裝指定技能
-npx skills add <owner>/skills --skill <skill-name>
+npx skills add HowardWhile/skills --skill lazy-stage
 
 # 全域安裝
-npx skills add <owner>/skills -g
+npx skills add HowardWhile/skills -g
 ```
 
 ## 授權條款
